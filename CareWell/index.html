@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="CareWell Dental & Medical Clinic - Your trusted healthcare partner in India. Quality dental care, general checkups, and specialist consultations.">
+  <title>CareWell Dental & Medical Clinic | Quality Healthcare Near You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function() {
+      try {
+        var root = document.documentElement;
+        var stored = localStorage.getItem('carewell-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = (stored === 'dark' || stored === 'light') ? stored : (prefersDark ? 'dark' : 'light');
+        root.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Loading overlay -->
+  <div id="loader" class="loader">
+    <div class="loader-inner">
+      <div class="loader-icon">
+        <svg viewBox="0 0 50 50" aria-hidden="true">
+          <circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <path d="M25 5 A20 20 0 0 1 45 25" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="31.4 31.4"/>
+        </svg>
+      </div>
+      <p class="loader-text">CareWell Clinic</p>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">◆</span>
+        <span class="logo-text">CareWell</span>
+        <span class="logo-sub">Clinic</span>
+      </a>
+      <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
+      <ul class="nav-menu" id="nav-menu">
+        <li class="nav-menu-header">
+          <span class="nav-menu-title">Menu</span>
+        </li>
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#doctors" class="nav-link">Doctors</a></li>
+        <li><a href="#appointment" class="nav-link">Appointment</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li class="nav-theme nav-theme-mobile">
+          <button type="button" class="theme-toggle theme-toggle-mobile" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+            <span class="theme-icon theme-icon-sun" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+            </span>
+            <span class="theme-icon theme-icon-moon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            </span>
+          </button>
+        </li>
+        <li class="nav-cta"><a href="#appointment" class="btn btn-primary btn-nav btn-nav-mobile"><span class="nav-cta-text-short">Book</span><span class="nav-cta-text-long">Book appointment</span></a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-grid-pattern" aria-hidden="true"></div>
+        <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+        <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-badge-wrap">
+            <span class="hero-badge-dot"></span>
+            <span class="hero-badge">NABH Accredited • Trusted Since 2010</span>
+          </div>
+          <h1 class="hero-title">Where Care Meets <span class="hero-title-gradient">Excellence</span></h1>
+          <p class="hero-desc">Premium dental and medical care under one roof. Expert doctors, state-of-the-art facilities, and a commitment to your wellbeing—so you and your family stay in the best hands.</p>
+          <div class="hero-actions">
+            <a href="#appointment" class="btn btn-primary btn-hero-cta">
+              <span>Book Appointment</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="tel:+918012345678" class="btn btn-outline btn-hero-secondary">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>Call Now</span>
+            </a>
+          </div>
+          <div class="hero-stats-card">
+            <div class="stat">
+              <span class="stat-num" data-target="15000">0</span>
+              <span class="stat-label">Happy Patients</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num" data-target="12">0</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-num" data-target="8">0</span>
+              <span class="stat-label">Specialist Doctors</span>
+            </div>
+          </div>
+      </div>
+      <div class="hero-divider" aria-hidden="true"></div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-section">
+      <div class="container">
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <div class="why-icon-wrap">
+              <span class="why-icon" aria-hidden="true">👨‍⚕️</span>
+            </div>
+            <h3>Expert Doctors</h3>
+            <p>Qualified specialists with years of experience in dental and general care.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-icon-wrap">
+              <span class="why-icon" aria-hidden="true">🩺</span>
+            </div>
+            <h3>Modern Equipment</h3>
+            <p>Digital X-ray, ECG, and latest technology for accurate diagnosis.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-icon-wrap">
+              <span class="why-icon" aria-hidden="true">📅</span>
+            </div>
+            <h3>Easy Booking</h3>
+            <p>Book online or call. Same-day appointments available.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-icon-wrap">
+              <span class="why-icon" aria-hidden="true">🛡️</span>
+            </div>
+            <h3>Insurance & Cashless</h3>
+            <p>We accept major insurance and offer cashless claim support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-image reveal">
+          <div class="about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&q=80" alt="CareWell Clinic interior">
+            <div class="about-badge">12+ Years</div>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-tag">About Us</p>
+          <h2 class="section-title">Committed to Your Wellbeing</h2>
+          <p class="about-text">CareWell Dental & Medical Clinic has been serving the community with compassionate healthcare since 2010. We combine modern technology with personalised care to deliver the best outcomes for our patients.</p>
+          <p class="about-text">Our team of qualified doctors and support staff work together to provide comprehensive dental care, general checkups, diagnostics, and specialist consultations—all in a clean, comfortable environment.</p>
+          <ul class="about-list">
+            <li>NABH-accredited facility</li>
+            <li>Digital X-ray & modern equipment</li>
+            <li>Emergency care available</li>
+            <li>Insurance & cashless support</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Visit Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section services" id="services">
+      <div class="container">
+        <p class="section-tag">Our Services</p>
+        <h2 class="section-title text-center">What We Offer</h2>
+        <p class="section-desc text-center">From routine checkups to specialised treatments, we are here for all your healthcare needs.</p>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon">🦷</div>
+            <h3>Dental Care</h3>
+            <p>Root canal, scaling, fillings, crowns, and cosmetic dentistry with painless procedures.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">🩺</div>
+            <h3>General Checkup</h3>
+            <p>Complete health screenings, BP monitoring, blood tests, and preventive care.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">💉</div>
+            <h3>Vaccinations</h3>
+            <p>Child & adult immunisation, flu shots, travel vaccines, and COVID-19 vaccination.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">🩹</div>
+            <h3>Minor Procedures</h3>
+            <p>Wound dressing, suturing, minor surgeries, and wound care under sterile conditions.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">📋</div>
+            <h3>Health Packages</h3>
+            <p>Corporate and family health packages with customised screening plans.</p>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-icon">🩻</div>
+            <h3>Diagnostics</h3>
+            <p>ECG, X-ray, ultrasound, and lab tests with quick reports.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Doctors -->
+    <section class="section doctors" id="doctors">
+      <div class="container">
+        <p class="section-tag">Our Team</p>
+        <h2 class="section-title text-center">Meet Our Doctors</h2>
+        <p class="section-desc text-center">Experienced specialists with the right tools and training to deliver the best care.</p>
+        <div class="doctors-grid">
+          <article class="doctor-card reveal">
+            <div class="doctor-image">
+              <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&q=80" alt="Dr. Rajesh Kumar">
+              <div class="doctor-experience">15+ Years</div>
+            </div>
+            <div class="doctor-info">
+              <h3>Dr. Rajesh Kumar</h3>
+              <p class="doctor-qualification">BDS, MDS (Conservative Dentistry)</p>
+              <p class="doctor-spec">Dental Surgeon</p>
+              <ul class="doctor-specializations">
+                <li>Root canal & endodontics</li>
+                <li>Cosmetic dentistry</li>
+                <li>Digital smile design</li>
+              </ul>
+              <a href="#appointment" class="btn btn-primary btn-doctor">Book Consultation</a>
+            </div>
+          </article>
+          <article class="doctor-card reveal">
+            <div class="doctor-image">
+              <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80" alt="Dr. Priya Sharma">
+              <div class="doctor-experience">12+ Years</div>
+            </div>
+            <div class="doctor-info">
+              <h3>Dr. Priya Sharma</h3>
+              <p class="doctor-qualification">MBBS, MD (General Medicine)</p>
+              <p class="doctor-spec">General Physician</p>
+              <ul class="doctor-specializations">
+                <li>Preventive & chronic care</li>
+                <li>Health screenings</li>
+                <li>Vaccination programmes</li>
+              </ul>
+              <a href="#appointment" class="btn btn-primary btn-doctor">Book Consultation</a>
+            </div>
+          </article>
+          <article class="doctor-card reveal">
+            <div class="doctor-image">
+              <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&q=80" alt="Dr. Amit Patel">
+              <div class="doctor-experience">8+ Years</div>
+            </div>
+            <div class="doctor-info">
+              <h3>Dr. Amit Patel</h3>
+              <p class="doctor-qualification">BDS, PG (Pediatric Dentistry)</p>
+              <p class="doctor-spec">Pediatric Dentist</p>
+              <ul class="doctor-specializations">
+                <li>Child-friendly dentistry</li>
+                <li>Behaviour management</li>
+                <li>Preventive dental care</li>
+              </ul>
+              <a href="#appointment" class="btn btn-primary btn-doctor">Book Consultation</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appointment -->
+    <section class="section appointment" id="appointment">
+      <div class="container">
+        <p class="section-tag">Book Now</p>
+        <h2 class="section-title text-center">Book an Appointment</h2>
+        <p class="section-desc text-center">Fill the form below and we will confirm your slot. You can also call us for same-day appointments.</p>
+        <form class="appointment-form reveal" id="appointment-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name <span>*</span></label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+              <span class="form-error" id="name-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number <span>*</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
+              <span class="form-error" id="phone-error"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com">
+              <span class="form-error" id="email-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="date">Preferred Date <span>*</span></label>
+              <input type="date" id="date" name="date" required>
+              <span class="form-error" id="date-error"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="department">Department <span>*</span></label>
+              <select id="department" name="department" required>
+                <option value="">Select department</option>
+                <option value="dental">Dental</option>
+                <option value="general">General Checkup</option>
+                <option value="vaccination">Vaccination</option>
+                <option value="diagnostics">Diagnostics</option>
+                <option value="other">Other</option>
+              </select>
+              <span class="form-error" id="department-error"></span>
+            </div>
+            <div class="form-group">
+              <label for="time">Preferred Time</label>
+              <select id="time" name="time">
+                <option value="">Select time slot</option>
+                <option value="09:00">09:00 AM</option>
+                <option value="10:00">10:00 AM</option>
+                <option value="11:00">11:00 AM</option>
+                <option value="12:00">12:00 PM</option>
+                <option value="16:00">04:00 PM</option>
+                <option value="17:00">05:00 PM</option>
+                <option value="18:00">06:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full-width">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="3" placeholder="Any specific concern or note..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Appointment Request</button>
+        </form>
+        <div class="form-success" id="form-success">
+          <p>Thank you! Your appointment request has been submitted. We will call you shortly to confirm.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <p class="section-tag">Testimonials</p>
+        <h2 class="section-title text-center">What Our Patients Say</h2>
+        <div class="testimonials-slider reveal">
+          <div class="slider-track" id="slider-track">
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-card-inner">
+                  <div class="testimonial-quote-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none"><path d="M18 22h-6v-2c0-4 2-8 6-10v4c-2 1.5-2 3-2 4v4h2v2zm18 0h-6v-2c0-4 2-8 6-10v4c-2 1.5-2 3-2 4v4h2v2z" fill="currentColor" opacity="0.25"/></svg>
+                  </div>
+                  <div class="testimonial-stars">★★★★★</div>
+                  <p class="testimonial-text">Very clean clinic and friendly staff. Dr. Rajesh explained everything clearly. My root canal was painless. Highly recommend CareWell.</p>
+                  <div class="testimonial-footer">
+                    <div class="testimonial-avatar" aria-hidden="true">R</div>
+                    <div class="testimonial-author">
+                      <strong>Ramesh M.</strong>
+                      <span>Dental patient</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-card-inner">
+                  <div class="testimonial-quote-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none"><path d="M18 22h-6v-2c0-4 2-8 6-10v4c-2 1.5-2 3-2 4v4h2v2zm18 0h-6v-2c0-4 2-8 6-10v4c-2 1.5-2 3-2 4v4h2v2z" fill="currentColor" opacity="0.25"/></svg>
+                  </div>
+                  <div class="testimonial-stars">★★★★★</div>
+                  <p class="testimonial-text">Took my mother for a general checkup. Dr. Priya was patient and thorough. The health package was value for money. Will come again.</p>
+                  <div class="testimonial-footer">
+                    <div class="testimonial-avatar" aria-hidden="true">K</div>
+                    <div class="testimonial-author">
+                      <strong>Kavitha S.</strong>
+                      <span>Family care</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-card-inner">
+                  <div class="testimonial-quote-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none"><path d="M18 22h-6v-2c0-4 2-8 6-10v4c-2 1.5-2 3-2 4v4h2v2zm18 0h-6v-2c0-4 2-8 6-10v4c-2 1.5-2 3-2 4v4h2v2z" fill="currentColor" opacity="0.25"/></svg>
+                  </div>
+                  <div class="testimonial-stars">★★★★★</div>
+                  <p class="testimonial-text">My son was scared of dentists. Dr. Amit made him comfortable and now he actually looks forward to visits. Great pediatric care.</p>
+                  <div class="testimonial-footer">
+                    <div class="testimonial-avatar" aria-hidden="true">A</div>
+                    <div class="testimonial-author">
+                      <strong>Anil K.</strong>
+                      <span>Parent</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-card-inner">
+                  <div class="testimonial-quote-icon" aria-hidden="true">
+                    <svg viewBox="0 0 48 48" fill="none"><path d="M18 22h-6v-2c0-4 2-8 6-10v4c-2 1.5-2 3-2 4v4h2v2zm18 0h-6v-2c0-4 2-8 6-10v4c-2 1.5-2 3-2 4v4h2v2z" fill="currentColor" opacity="0.25"/></svg>
+                  </div>
+                  <div class="testimonial-stars">★★★★★</div>
+                  <p class="testimonial-text">Got my vaccination and health screening done here. Quick, professional, and affordable. Convenient location too.</p>
+                  <div class="testimonial-footer">
+                    <div class="testimonial-avatar" aria-hidden="true">S</div>
+                    <div class="testimonial-author">
+                      <strong>Sunita R.</strong>
+                      <span>Health package</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="slider-controls">
+            <button type="button" class="slider-btn prev" id="slider-prev" aria-label="Previous testimonial">‹</button>
+            <div class="slider-dots" id="slider-dots"></div>
+            <button type="button" class="slider-btn next" id="slider-next" aria-label="Next testimonial">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Visit Us -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <p class="section-tag">Contact</p>
+        <h2 class="section-title text-center">Visit Us</h2>
+        <p class="section-desc text-center">CareWell Dental & Medical Clinic — find our address, directions, phone and opening hours below.</p>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="visit-us-card">
+              <h3 class="visit-us-title">CareWell Dental & Medical Clinic</h3>
+              <dl class="visit-us-list">
+                <div class="visit-us-item">
+                  <dt>Address</dt>
+                  <dd>Plot no. 3, near Double Railways crossing, Rath Nagar, Alwar, Rajasthan 301001</dd>
+                </div>
+                <div class="visit-us-item">
+                  <dt>Get there</dt>
+                  <dd>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Plot+no.+3,+near+Double+Railways+crossing,+Rath+Nagar,+Alwar,+Rajasthan+301001" target="_blank" rel="noopener" class="contact-get-directions">Get directions · 21 mins</a>
+                  </dd>
+                </div>
+                <div class="visit-us-item">
+                  <dt>Hours</dt>
+                  <dd>Closed · Opens 5 PM</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+          <div class="contact-map reveal">
+            <iframe src="https://www.google.com/maps?q=Plot+no.+3,+near+Double+Railways+crossing,+Rath+Nagar,+Alwar,+Rajasthan+301001&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="CareWell Clinic location - Alwar"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-cta-bar">
+      <div class="container footer-cta-inner">
+        <div class="footer-cta-text">
+          <strong>Ready to book your appointment?</strong>
+          <span>Schedule a visit with our experts today.</span>
+        </div>
+        <a href="#appointment" class="btn btn-primary btn-footer-cta">Book Now</a>
+      </div>
+    </div>
+    <div class="footer-main">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#hero" class="footer-logo">
+              <span class="logo-icon">◆</span>
+              <span class="logo-text">CareWell</span>
+              <span class="logo-sub">Clinic</span>
+            </a>
+            <p class="footer-tagline">Your trusted partner for dental and medical care. Quality, compassion, and excellence since 2010.</p>
+            <div class="footer-social">
+              <span class="footer-social-label">Connect with us</span>
+              <div class="social-links">
+                <a href="#" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                <a href="#" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                <a href="#" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+                <a href="https://wa.me/918012345678" aria-label="WhatsApp" title="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+              </div>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-heading">Quick Links</h4>
+            <ul class="footer-list">
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#services">Services</a></li>
+            <li><a href="#doctors">Our Doctors</a></li>
+            <li><a href="#appointment">Book Appointment</a></li>
+              <li><a href="#testimonials">Testimonials</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4 class="footer-heading">Our Services</h4>
+            <ul class="footer-list">
+              <li><a href="#services">Dental Care</a></li>
+              <li><a href="#services">General Checkup</a></li>
+              <li><a href="#services">Vaccinations</a></li>
+              <li><a href="#services">Health Packages</a></li>
+              <li><a href="#services">Diagnostics</a></li>
+            </ul>
+          </div>
+          <div class="footer-col footer-contact">
+            <h4 class="footer-heading">Contact Info</h4>
+            <ul class="footer-contact-list">
+              <li>
+                <span class="footer-contact-icon" aria-hidden="true">📍</span>
+                <span>Plot no. 3, near Double Railways crossing, Rath Nagar, Alwar, Rajasthan 301001</span>
+              </li>
+              <li class="footer-hours">
+                <span class="footer-contact-icon" aria-hidden="true">🕐</span>
+                <span>Closed · Opens 5 PM</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p class="footer-copyright">&copy; 2025 CareWell Dental & Medical Clinic. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <span class="footer-legal-sep">·</span>
+          <a href="#">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating CTA -->
+  <a href="#appointment" class="float-cta" id="float-cta" aria-label="Book appointment">
+    <span class="float-cta-text">Book Now</span>
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
